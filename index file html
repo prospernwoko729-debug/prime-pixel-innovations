@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Pixel Innovations</title>
+</head>
+
+<body><body>
+
+    c
+
+    <h1>```html
+<h1>Building the Digital Future with <span>AI & Innovation</span></h1>
+
+<p>
+  We create modern websites, AI-powered solutions, intelligent
+  automation and creative digital experiences that help businesses
+  and individuals grow.
+</p>
+
+<div class="hero-buttons">
+  <a href="#services" class="hero-btn primary">Explore Services</a>
+  <a href="#projects" class="hero-btn secondary">View Projects</a>
+</div>```html id="y2h8sk"
+<div class="section-title">
+  <span class="section-label">OUR PROJECTS</span>
+  <h2>What We're Building</h2>
+  <p>
+    A selection of digital solutions designed to combine
+    creativity, technology and innovation.
+  </p>
+</div>
+
+<div class="projects-container">
+
+  <div class="project-card">
+    <div class="project-image">AI</div>
+    <div class="project-content">
+      <span>AI SOLUTION</span>
+      <h3>AI Business Assistant</h3>
+      <p>
+        An intelligent assistant designed to help businesses
+        automate tasks and interact with customers.
+      </p>
+      <a href="#contact">Learn More →</a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <div class="project-image">WEB</div>
+    <div class="project-content">
+      <span>WEB DEVELOPMENT</span>
+      <h3>Modern Business Website</h3>
+      <p>
+        A responsive and professional website designed to
+        give a business a strong digital presence.
+      </p>
+      <a href="#contact">Learn More →</a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <div class="project-image">AUTO</div>
+    <div class="project-content">
+      <span>AUTOMATION</span>
+      <h3>Smart Workflow Automation</h3>
+      <p>
+        Automated workflows that reduce repetitive tasks and
+        help businesses work more efficiently.
+      </p>
+      <a href="#contact">Learn More →</a>
+    </div>
+  </div>
+
+</div>
+```
+
+```
+
+
+</section><section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Web Development</h3>
+            <p>We build modern websites for businesses and individuals.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>AI Automation</h3>
+            <p>We create smart automation systems that save time and effort.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Digital Solutions</h3>
+            <p>We create digital solutions that help businesses grow.</p>
+        </div>
+
+    </div>
+
+</section>
+        <h2>Prime Pixel</h2>
+
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- the rest of your website goes here -->
+
+</body>
+
+    <<section <section id="home" class="hero">
+
+    <h1>Welcome to Prime Pixel Innovations</h1>
+
+    <p>We create innovative digital solutions for businesses and individuals.</p>
+
+    <button>Get Started</button>
+
+</section><section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Web Development</h3>
+            <p>We build modern and responsive websites for businesses and individuals.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>AI Automation</h3>
+            <p>We create smart automation systems that help businesses save time.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Digital Solutions</h3>
+            <p>We provide useful digital solutions designed to solve real problems.</p>
+        </div>
+
+    </div>
+
+</section><section class="about">
+
+    <div class="about-content">
+
+        <h2>About Prime Pixel Innovations</h2>
+
+        <p>
+            Prime Pixel Innovations is a digital technology company focused
+            on creating modern websites, AI automation systems, and innovative
+            digital solutions.
+        </p>
+
+        <p>
+            Our goal is to help individuals and businesses use technology
+            to work smarter, grow faster, and reach more people.
+        </p>
+
+    </div><section id="projects" class="projects"></section>
+
+    <h2>Our Projects</h2>
+
+    <p>Some of the digital solutions we can create.</p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Business Website</h3>
+            <p>Modern websites designed for businesses and brands.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>AI Chatbot</h3>
+            <p>Smart chatbots that can communicate with customers.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Automation System</h3>
+            <p>Automated workflows that reduce repetitive tasks.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</section><section class="portfolio">
+
+    <h2>Our Projects</h2>
+
+    <p class="portfolio-intro">
+        Here are some of the digital solutions we can create.
+    </p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Business Website</h3>
+            <p>A modern website designed to help a business build its online presence.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>AI Chatbot</h3>
+            <p>An intelligent chatbot that can answer questions and assist customers.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Automation System</h3>
+            <p>An automated workflow designed to reduce repetitive business tasks.</p>
+        </div>
+
+    </div>
+
+
+
+    </form>
+
+</section>```html
+<!-- Services Section -->
+<section id="services" class="services">
+  <div class="section-title">
+    <h2>Our Services</h2>
+    <p>Digital solutions designed to help your ideas grow.</p>
+  </div>
+
+  <div class="services-container">
+
+    <div class="service-card">
+      <div class="service-icon">💻</div>
+      <h3>Web Development</h3>
+      <p>
+        We create modern, responsive and professional websites
+        for businesses, brands and individuals.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🤖</div>
+      <h3>AI Solutions</h3>
+      <p>
+        We build AI-powered solutions that help make digital
+        experiences smarter and more useful.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">⚙️</div>
+      <h3>AI Automation</h3>
+      <p>
+        We automate repetitive tasks and create intelligent
+        workflows that save time and improve productivity.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🎨</div>
+      <h3>Digital Design</h3>
+      <p>
+        Professional graphics, promotional materials and
+        creative digital designs for your brand.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">📱</div>
+      <h3>Social Media Content</h3>
+      <p>
+        Engaging digital content designed to help brands
+        connect with their audience online.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🚀</div>
+      <h3>Digital Innovation</h3>
+      <p>
+        Creative technology solutions that turn ideas into
+        practical and valuable digital experiences.
+      </p>
+    </div>
+
+  </div>
+</section>```html id="2h6n8k"
+<!-- About Section -->
+<section id="about" class="about">
+  <div class="about-container">
+
+    <div class="about-text">
+      <span class="section-label">TELL US MORE</span>
+
+      <h2>Turning Ideas Into Digital Solutions</h2>
+
+      <p>
+        At Prime Pixel Innovations, we combine technology,
+        creativity and artificial intelligence to create
+        practical digital solutions for individuals,
+        businesses and brands.
+      </p>
+
+      <p>
+        From modern websites and AI-powered solutions to
+        automation and digital design, we help turn ideas
+        into professional digital experiences.
+      </p>
+
+      <a href="#contact" class="about-button">Work With Us</a>
+    </div>
+
+    <div class="about-highlight">
+      <div class="highlight-box">
+        <h3>Innovation</h3>
+        <p>Creative solutions built around modern technology.</p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Technology</h3>
+        <p>Smart digital tools designed to solve real problems.</p>
+      </div>
+
+      <div class="highlight-box">
+        <h3>Growth</h3>
+        <p>Helping businesses build a stronger digital presence.</p>
+      </div>
+    </div>
+
+  </div>
+</section>```html id="n8q3vz"
+<!-- Why Choose Us Section -->
+<section id="why-us" class="why-us">
+  <div class="section-title">
+    <span class="section-label">WHY CHOOSE US</span>
+    <h2>Built For The Digital Future</h2>
+    <p>
+      We combine creativity, technology and innovation to
+      create digital solutions that make a difference.
+    </p>
+  </div>
+
+  <div class="why-container">
+
+    <div class="why-card">
+      <div class="why-icon">💡</div>
+      <h3>Creative Ideas</h3>
+      <p>
+        We transform ideas into creative and practical digital
+        experiences.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <h3>Smart Technology</h3>
+      <p>
+        We use modern technology and AI to build smarter
+        digital solutions.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">🎯</div>
+      <h3>Focused Solutions</h3>
+      <p>
+        Every solution is designed around the specific goals
+        and needs of the project.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">🚀</div>
+      <h3>Future Ready</h3>
+      <p>
+        We build with the future in mind, helping digital
+        projects stay useful and adaptable.
+      </p>
+    </div>
+
+  </div>
+</section><section id="contact" class="contact"></section>
+```<section id="contact" class="contact">
+
+  <h2>Contact Us</h2>
+
+  <p>Have a project in mind? Send us a message.</p>
+
+  <!-- your existing contact form and content -->
+
+</section>```html
+<section id="contact" class="contact">
+
+  <div class="section-title">
+    <span class="section-label">GET IN TOUCH</span>
+
+    <h2>Contact Us</h2>
+
+    <p>
+      Have a project in mind? Send us a message and
+      let's turn your idea into a digital solution.
+    </p>
+  </div>
+
+  <div class="contact-container">
+
+    <div class="contact-info">
+
+      <h3>Let's Build Something Great</h3>
+
+      <p>
+        Whether you need a website, AI solution, automation
+        workflow, or digital design, Prime Pixel Innovations
+        is ready to help.
+      </p>
+
+      <div class="contact-item">
+        <strong>Services</strong>
+        <p>Web Development • AI Solutions • Automation • Digital Design</p>
+      </div>
+
+      <div class="contact-item">
+        <strong>Location</strong>
+        <p>Lagos, Nigeria</p>
+      </div>
+
+    </div>
+
+    <form class="contact-form" name="contact" method="POST" data-netlify="true"></form>
+<input type="hidden" name="form-name" value="contact">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Your Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          placeholder="Tell us about your project..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="contact-button">
+        Send Message
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+```
+
+
+
+    <form>
+
+        <<form>
+
+</body><body>
+
+    <nav>
+        <h2>Prime Pixel</h2>
+```html id="6w5jzv"
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#why-us">Why Us</a>
+<a href="#contact">Contact</a>
+```
+
+    
+
+</body>.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+<footer>
+
+    
+<div class="footer-content">
+
+  <div class="footer-brand">
+    <h3>Prime Pixel Innovations</h3>
+    <p>
+      Creating innovative digital solutions for a smarter,
+      more connected future.
+    </p>
+  </div>
+
+  <div class="footer-links">
+    <h4>Quick Links</h4>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="footer-services">
+    <h4>Services</h4>
+    <p>Web Development</p>
+    <p>AI Solutions</p>
+    <p>AI Automation</p>
+    <p>Digital Design</p>
+  </div>
+
+</div>
+
+<div class="footer-bottom">
+  <p>© 2026 Prime Pixel Innovations. All rights reserved.</p>
+</div>
+```
+
+
+</footer>
+}
+</html>
